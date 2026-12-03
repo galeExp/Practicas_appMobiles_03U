@@ -66,7 +66,7 @@ WHERE starred = 1;
 
 **Captura:**
 
-![Pregunta 2](capturas/pregunta-02.png)
+![Pregunta 2](capturas/Pregunta-02.png)
 
 ---
 
@@ -82,7 +82,7 @@ select count (*) from email where sender='puck@example.com';
 
 **Captura:**
 
-![Pregunta 3](capturas/pregunta-03.png)
+![Pregunta 3](capturas/Pregunta-03.png)
 
 ---
 
@@ -99,7 +99,7 @@ WHERE subject LIKE '%love%';
 
 **Captura:**
 
-![Pregunta 4](capturas/pregunta-04.png)
+![Pregunta 4](capturas/Pregunta-04.png)
 
 ---
 
@@ -118,7 +118,7 @@ LIMIT 3;
 
 **Captura:**
 
-![Pregunta 5](capturas/pregunta-05.png)
+![Pregunta 5](capturas/Pregunta-05.png)
 
 ---
 
@@ -135,7 +135,7 @@ WHERE folder = 'spam' AND read = 0;
 
 **Captura:**
 
-![Pregunta 6](capturas/pregunta-06.png)
+![Pregunta 6](capturas/Pregunta-06.png)
 
 ---
 
@@ -154,7 +154,7 @@ LIMIT 1;
 
 **Captura:**
 
-![Pregunta 7](capturas/pregunta-07.png)
+![Pregunta 7](capturas/Pregunta-07.png)
 
 ---
 
@@ -172,7 +172,7 @@ WHERE id = 6
 
 **Captura:**
 
-![Pregunta 8](capturas/pregunta-08.png)
+![Pregunta 8](capturas/Pregunta-08.png)
 
 ---
 
