@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Controles externos al grupo -->
+
+    <item
+        android:id="@+id/menu_visibilidad"
+        android:title="Ocultar grupo"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_habilitar"
+        android:title="Deshabilitar grupo"
+        app:showAsAction="never" />
+    <!-- Grupo de acciones -->
+    <group
+        android:id="@+id/grupo_acciones">
+
+        <item
+            android:id="@+id/accion_editar"
+            android:title="Editar"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/accion_compartir"
+            android:title="Compartir"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/accion_eliminar"
+            android:title="Eliminar"
+            app:showAsAction="never" />
+
+    </group>
+
+</menu>

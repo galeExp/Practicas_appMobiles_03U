@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Menus Android</string>
+    <string name="cab_editar">Editar</string>
+    <string name="cab_copiar">Copiar</string>
+    <string name="cab_restaurar">Restablecer</string>
+
+</resources>

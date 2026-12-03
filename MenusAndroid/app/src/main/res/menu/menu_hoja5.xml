@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/popup_detalles"
+        android:title="Ver detalles" />
+
+    <item
+        android:id="@+id/popup_compartir"
+        android:title="Compartir" />
+
+    <item
+        android:id="@+id/popup_actualizar"
+        android:title="Actualizar" />
+
+    <item
+        android:id="@+id/popup_restaurar"
+        android:title="Restablecer" />
+
+</menu>

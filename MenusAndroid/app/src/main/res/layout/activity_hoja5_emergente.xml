@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- BARRA SUPERIOR -->
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        app:title="Menú emergente"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- CONTENIDO -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="POPUP MENU"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:gravity="center"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Presiona el botón para desplegar el menú emergente y seleccionar una acción."
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:layout_marginBottom="30dp" />
+
+        <!-- BOTÓN QUE ACTIVA EL POPUPMENU -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuEmergente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Más opciones"
+            android:textSize="16sp"
+            android:padding="12dp"
+            app:icon="@android:drawable/ic_menu_more"
+            app:iconGravity="textStart" />
+
+        <!-- RESULTADO -->
+
+        <TextView
+            android:id="@+id/txtResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:padding="25dp"
+            android:gravity="center"
+            android:text="Selecciona una opción del menú"
+            android:textSize="16sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:background="#E3F2FD" />
+
+    </LinearLayout>
+
+</LinearLayout>

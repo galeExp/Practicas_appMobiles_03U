@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/cab_editar"
+        android:title="@string/cab_editar"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/cab_copiar"
+        android:title="@string/cab_copiar"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/cab_restaurar"
+        android:title="@string/cab_restaurar"
+        app:showAsAction="ifRoom" />
+</menu>
