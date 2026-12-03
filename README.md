@@ -178,4 +178,4 @@ WHERE id = 6
 
 ## Notas
 - Las capturas están en la carpeta `capturas/` con nombres `pregunta-01.png` a `pregunta-08.png`.
-- Completar los campos marcados con [COMPLETAR] antes de subir al repositorio.
+
