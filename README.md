@@ -178,4 +178,110 @@ WHERE id = 6
 
 ## Notas
 - Las capturas están en la carpeta `capturas/` con nombres `pregunta-01.png` a `pregunta-08.png`.
+- ---
+---
+---
+# Alta Producto
+
+Aplicación Android de formulario para dar de alta productos en una tienda, desarrollada con Jetpack Compose y Kotlin como práctica de la Semana 9 de Desarrollo de Aplicaciones Móviles (Unidad III).
+
+## Datos del alumno
+
+- **Nombre:** Gael Uriel López García
+- **Matrícula:** 250954
+- **Programa:** TSM Desarrollo de Software Multiplataforma, UTXicotepec
+- **Grupo:** 4° "C"
+
+## Contexto asignado
+
+Dígito final de la matrícula: **4**, por lo tanto el contexto es **Alta de producto en una tienda**.
+
+| Elemento | Valor |
+|---|---|
+| Título del formulario | Alta de producto |
+| Campo de texto 1 | Nombre del producto |
+| Campo de texto 2 | Marca |
+| Campo numérico | Precio en pesos (mínimo: 1) |
+| Campo de fecha | Fecha de caducidad |
+| Grupo de opciones (RadioButton) | Categoría: Abarrotes y Limpieza |
+| Campo de notas (opcional) | Descripción del producto |
+
+## Funcionamiento
+
+1. Captura nombre y marca (obligatorios, con contador de caracteres).
+2. Ingresa el precio. Si es menor a 1 peso, muestra un mensaje de error.
+3. Selecciona la fecha de caducidad desde un calendario.
+4. Elige una categoría con los botones de opción.
+5. Escribe una descripción opcional.
+6. Marca la casilla de confirmación para habilitar el botón **Dar de alta**.
+7. Al registrar, muestra un indicador de progreso y luego un diálogo con el resumen.
+8. El botón **Limpiar** del diálogo vacía el formulario.
+
+## Estructura principal
+
+```
+app/src/main/java/com/example/altaproducto/
+├── MainActivity.kt     # Punto de entrada y conexión del diálogo
+├── MainScreen.kt       # Pantalla del formulario
+├── Producto.kt         # Clase de datos
+├── FormUtils.kt        # Formato de fechas y resumen
+├── FakeUtils.kt        # Simulación de espera para el indicador de progreso
+└── ui/componentes/     # AntTextField, AntTfDate, DatePickerModal, AntDialogInfo
+```
+
+Los textos están en `res/values/strings.xml` y los valores numéricos en `integers.xml`, de modo que el código no contiene textos escritos a mano.
+
+## Pruebas
+
+Se ejecutó cada una de las ocho pruebas de la guía en un Nothing A015 (Android).
+
+| # | Prueba | Resultado |
+|---|---|---|
+| 1 | La app muestra "Alta de producto" | ✔ |
+| 2 | Contador de caracteres en campos de texto | ✔ |
+| 3 | Campo obligatorio vacío muestra borde rojo y mensaje | ✔ |
+| 4 | Precio menor al mínimo muestra "Precio mínimo: 1 peso" | ✔ |
+| 5 | El calendario se abre y escribe la fecha | ✔ |
+| 6 | El botón "Dar de alta" se activa al marcar la casilla | ✔ |
+| 7 | Indicador de progreso y diálogo con el resumen | ✔ |
+| 8 | "Limpiar" vacía el formulario | ✔ |
+
+### Capturas
+
+**1. Formulario inicial con datos capturados** (`capturas/01_formulario.png`)
+
+![Formulario](capturas/01_formulario.png)
+
+**2. Validación de campo obligatorio** (`capturas/02_validacion.png`)
+
+![Validación](capturas/02_validacion.png)
+
+**3. Precio menor al mínimo** (`capturas/03_precio_minimo.png`)
+
+![Precio mínimo](capturas/03_precio_minimo.png)
+
+**4. Indicador de progreso** (`capturas/04_progreso.png`)
+
+![Progreso](capturas/04_progreso.png)
+
+**5. Diálogo con el resumen** (`capturas/05_resumen.png`)
+
+![Resumen](capturas/05_resumen.png)
+
+**6. Formulario limpio tras "Limpiar"** (`capturas/06_limpiar.png`)
+
+![Limpiar](capturas/06_limpiar.png)
+
+## Cómo ejecutar
+
+1. Clona el repositorio.
+2. Ábrelo en Android Studio.
+3. Espera a que termine la sincronización de Gradle.
+4. Ejecuta la app en un emulador o dispositivo con Android 8.0 (API 26) o superior.
+
+## Tecnologías
+
+- Kotlin
+- Jetpack Compose (Material 3)
+- Android Studio
 
