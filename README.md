@@ -274,7 +274,7 @@ Se ejecutó cada una de las ocho pruebas de la guía en un Nothing A015 (Android
 
 ## Cómo ejecutar
 
-1. Clona el repositorio.
+1. Descarga la carpeta con el nombre de la tarea AltaProducto
 2. Ábrelo en Android Studio.
 3. Espera a que termine la sincronización de Gradle.
 4. Ejecuta la app en un emulador o dispositivo con Android 8.0 (API 26) o superior.
